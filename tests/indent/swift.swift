@@ -114,3 +114,11 @@ let multi = """
 unindented
   indented
 """
+
+func chain() {
+  let value = client
+    .request()
+//            ^ 4 eof
+    .send()
+//         ^ 4
+}
