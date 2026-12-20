@@ -21,6 +21,12 @@
   ")"
 ] @outdent
 
+(function_call
+  name: (method_index_expression
+    table: (_) @table
+    ":" @colon)
+  (#not-same-line? @table @colon)) @indent @extend
+
 ; Handle partially typed code.
 (ERROR "then" @indent @extend)
 (ERROR "do" @indent @extend)
