@@ -130,3 +130,14 @@ function braceless() {
     once();
   while (cond);
 }
+
+function chain() {
+  const value = client
+    .request()
+//            ^ 4 eof
+    .send();
+//          ^ 2 eof
+  return client
+    .request()
+//            ^ 4
+}
