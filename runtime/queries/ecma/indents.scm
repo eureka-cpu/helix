@@ -34,6 +34,12 @@
   ")"
 ] @outdent
 
+(call_expression
+  function: (member_expression
+    object: (_) @object
+    "." @dot)
+  (#not-same-line? @object @dot)) @extend
+
 ; Single-statement bodies without braces (if/else/while/for/do). Indent the
 ; statement node so a newline typed after the header indents — capturing the
 ; body child alone only reindents existing lines, since the typing-direction
