@@ -18,3 +18,13 @@ object Main {
     "b" -> 2,
   )
 }
+
+object Chain {
+  def chain() = {
+    val value = client
+      .request()
+//              ^ 6 eof
+      .send()
+//           ^ 6
+  }
+}
