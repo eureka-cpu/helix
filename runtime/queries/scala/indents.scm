@@ -22,3 +22,9 @@
   "]"
   ")"
 ] @outdent
+
+(call_expression
+  function: (field_expression
+    value: (_) @value
+    "." @dot)
+  (#not-same-line? @value @dot)) @extend
