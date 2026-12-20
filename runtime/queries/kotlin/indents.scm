@@ -43,4 +43,10 @@
   "]"
 ] @outdent
 
+(call_expression
+  (navigation_expression
+    (_) @receiver
+    (navigation_suffix "." @dot))
+  (#not-same-line? @receiver @dot)) @extend
+
 (string_literal) @opaque

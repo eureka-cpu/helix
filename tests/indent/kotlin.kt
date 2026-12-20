@@ -43,3 +43,11 @@ val multi = """
 unindented
     indented
 """
+
+fun chain() {
+    val value = client
+        .request()
+//                ^ 8 eof
+        .send()
+//             ^ 8
+}
