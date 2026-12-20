@@ -25,4 +25,12 @@ function M.process(items)
   return total, config
 end
 
+local function chain()
+  local value = client
+    :request()
+--            ^ 4 eof
+    :send()
+--         ^ 4
+end
+
 return M
