@@ -38,6 +38,12 @@
   ">"
 ] @outdent
 
+(call_expression
+  (navigation_expression
+    target: (_) @target
+    suffix: (navigation_suffix "." @dot))
+  (#not-same-line? @target @dot)) @extend
+
 (assignment
   .
   (_) @expr-start
