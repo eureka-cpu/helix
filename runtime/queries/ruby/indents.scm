@@ -25,3 +25,8 @@
   "rescue"
   "ensure"
 ] @outdent
+
+(call
+  receiver: (_) @receiver
+  operator: _ @operator
+  (#not-same-line? @receiver @operator)) @extend
