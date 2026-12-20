@@ -87,3 +87,11 @@ const char *raw = R"(
 unindented
   indented
 )";
+
+void chain() {
+  auto value = client
+    .request()
+//            ^ 4 eof
+    .send();
+//          ^ 2 eof
+}
