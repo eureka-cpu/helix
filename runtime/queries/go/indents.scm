@@ -39,6 +39,7 @@
 (expression_case ":" @indent @extend)
 (default_case ":" @indent @extend)
 (type_case ":" @indent @extend)
+(ERROR "." @indent @extend)
 
 ; Labels (`Loop:`, `done:`) are de-indented one level by gofmt.
 ; Capturing the label_name (a child, not an ancestor of the labeled body)
