@@ -40,3 +40,11 @@ module Greeter
     end
   end
 end
+
+def chain
+  value = client
+    .request
+#           ^ 4 eof
+    .send
+#        ^ 4
+end
