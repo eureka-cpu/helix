@@ -126,3 +126,12 @@ first
 last`
 	return query
 }
+
+func chain() {
+	value := client.
+		Request().
+//                ^ 8 eof
+		Send()
+//            ^ 4
+	use(value)
+}
